@@ -6,4 +6,5 @@ Obrazloženje | Nastavnici ne smiju mijenjati model praćenja nakon što semesta
 Način provjere | Provjera statične tablice, koja sadrži sve definirane elemente praćenja i koja se ne može izmjenjivati.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Nastavnik kolegija
+
 ![FZ-1-ros](https://user-images.githubusercontent.com/126580971/225025346-4d5a4de3-847c-4b0d-8d5b-a5c2fb76c647.PNG)
